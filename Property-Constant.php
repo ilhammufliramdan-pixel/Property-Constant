@@ -1,6 +1,6 @@
 <?php
 namespace pbo\marketplace;
-class produk {
+trait produk {
     //Property
     private string $kode;
     private string $nama;
@@ -10,7 +10,7 @@ class produk {
 
 //constant
 
-    public const PAJAK = 0.11;
+    
     public function __construct(){
         
     }
